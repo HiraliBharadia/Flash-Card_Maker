@@ -1,0 +1,58 @@
+.navbar {
+  display: flex;                  /* This forces everything into one line */
+  justify-content: space-between; /* Pushes Logo to left, Links to center, Icon to right */
+  align-items: center;            /* Centers items vertically */
+  padding: 10px 40px;             /* Adds some breathing room on the sides */
+  background-color: white;
+  border-bottom: 1px solid #e5e7eb;
+  height: 70px;                   /* Consistent height */
+}
+
+/* --- Center Links --- */
+.navbar-center {
+  display: flex;                  /* Puts the 4 links in a row */
+  gap: 30px;                      /* Adds space between each link */
+  align-items: center;
+}
+
+/* --- Brand/Logo Side --- */
+.navbar-left .logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 10px;
+}
+
+.nav-logo-img {
+  height: 40px;                   /* Prevents the image from being huge */
+  width: auto;
+}
+
+.brand-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #1f2937;
+}
+
+/* --- Link Styling --- */
+.nav-link {
+  text-decoration: none;
+  color: #4b5563;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-link:hover {
+  color: #2563eb;                 /* Turns blue on hover */
+}
+
+.nav-badge {
+  
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+

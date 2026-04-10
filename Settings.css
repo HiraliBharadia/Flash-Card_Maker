@@ -1,0 +1,79 @@
+.settings-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+.settings-content {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.profile-card {
+  background: white;
+  border: 2px solid #000; /* Thick black border from image */
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 8px 8px 0px #000; /* Hard black shadow from image */
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.status-badge {
+  background: #f3f4f6;
+  border: 1px solid #000;
+  padding: 2px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  padding: 12px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.disabled-input {
+  background-color: #f9fafb;
+  color: #6b7280;
+}
+
+.logout-section {
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.logout-btn {
+  width: 100%;
+  background: #ff4d4d;
+  color: white;
+  border: 2px solid #000;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e60000;
+  box-shadow: 4px 4px 0px #000;
+}
